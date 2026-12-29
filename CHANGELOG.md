@@ -6,6 +6,12 @@ All notable changes to Ledger are recorded here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- CI runs on GitHub's hosted Linux, macOS and Windows runners with Racket
+  installed by `setup-racket`; public repositories never use self-hosted
+  runners.
+
 ### Added
 
 - `ledger/crc32`: CRC-32 (IEEE 802.3) checked against standard vectors.
