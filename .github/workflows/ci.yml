@@ -1,7 +1,7 @@
 # CI for a Racket package in the turlamai-labs family.
 #
 # Replace ledger with the package name (same as info.rkt `name` and the
-# top-level collection directory) and ledger/scribblings/ledger.scrbl with the path to the
+# top-level collection directory) and ledger-doc/scribblings/ledger.scrbl with the path to the
 # Scribble manual.
 #
 # Runs on GitHub's hosted Linux, macOS and Windows runners (public
@@ -58,5 +58,5 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           raco scribble ++xref-in setup/xref load-collections-xref \
-            --htmls --dest "$RUNNER_TEMP/ledger-docs" ledger/scribblings/ledger.scrbl
+            --htmls --dest "$RUNNER_TEMP/ledger-docs" ledger-doc/scribblings/ledger.scrbl
           test -s "$RUNNER_TEMP/ledger-docs/ledger/index.html"

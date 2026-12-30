@@ -12,7 +12,7 @@ for compatibility alone (`docs/HISTORY.md`).
 
 - `ledger/page.rkt`: slotted pages, free-space accounting, CRC-32 checksums
 - `ledger/crc32.rkt`: CRC-32 against standard vectors
-- `ledger/scribblings/ledger.scrbl`: the manual; every public function has rationale, invariant and an executed example
+- `ledger-doc/scribblings/ledger.scrbl`: the manual; every public function has rationale, invariant and an executed example
 - `ledger-test/`: rackunit tests; one file per layer
 - `scripts/fmt-check.rkt`: formatting gate used by CI
 - `docs/`: roadmap, ADRs, HISTORY
